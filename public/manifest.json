@@ -1,0 +1,26 @@
+{
+  "name": "Ukuaji Agrovet Distributors",
+  "short_name": "Ukuaji Agrovet",
+  "description": "Premium Agricultural Solutions in Murang'a, Kenya",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0D0D0D",
+  "theme_color": "#C4A35A",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/ukuaji.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/ukuaji.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "categories": ["agriculture", "business", "shopping"],
+  "lang": "en-KE"
+}
